@@ -10,10 +10,10 @@ def start_unisoc_bridge():
         try:
             output = subprocess.check_output(["termux-usb", "-l"]).decode().strip()
             if "/dev/bus/usb/" in output:
-                address = [line.strip() for line in output.split('\n') if "/dev/bus/usb/" in line][0]
+                address = [line.strip().strip('",[] ') for line in output.split('\n') if "/dev/bus/usb/" in line][0]
                 if address:
                     print(f"\n[+] Caught interface target at: {address}")
-                    cmd = f"termux-usb -r {address} -e 'export TERMUX_USB_FD=$1; python3 spd_main.py {' '.join(sys.argv[1:])}'"
+                    cmd = f'termux-usb -r -e \'export TERMUX_USB_FD=$1; python3 spd_main.py {" ".join(sys.argv[1:])}\' "{address}"'
                     os.system(cmd)
                     return
         except KeyboardInterrupt:
@@ -24,4 +24,3 @@ def start_unisoc_bridge():
 
 if __name__ == "__main__":
     start_unisoc_bridge()
-
