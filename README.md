@@ -32,25 +32,23 @@ This tool achieves its completely **No-Root framework** by:
 
 2. Then completely power off your target phone
 
-3. Then type the command you want to run in inthe terminul while being in the tool's folder, and press enter
+3. Then type the command you want, and press enter
 
-4. After the the text appers saying "Scanning for Unisoc BootROM/Loader interface", hold booth volume buttons of the target phone, and while holding them, connect the cable to it
+4. After the text appears saying "Scanning for Unisoc BootROM/Loader interface", hold booth volume buttons of the target phone, and while holding them, connect the cable to it
 
 5. If you are using a OTG adaptor, connect the OTG to the host phone and type c part of the usb cable to the target phone
 
 6. If you are using a type c to type c cable, you can connect any sids to the phones
 
-7. After you connect booth phone, if the target phone gets detected by the scrip, you will see a Termux:api popup on the host phone asking to allow access to the connected usb device
+7. After you connect booth phone, if the target phone gets detected by the scrip, you will see a Termux api pop-up on the host phone asking to allow access to the connected usb device, Press "OK" on that pop-up as soon as it appears without any dealy, as you will have only ~2 to ~3 befor your target phone times out and reboots
 
-8. Press "OK" on that popup as soon as it appers, as you will have only ~2 to ~3 befor your target phone times out and reboots
+9. If your timing is perfect, the opration will begin, it finishing timing depends on your host phone and the command you give ot
 
-9. If your timing is perfect, the flashing will begin, and it will go on for atlest 2 to 5 minutes
-
-10. After it finises, you can safly unplug the phone and safly reboot
+10. After it finises, you can safely unplug the phone and reboot
 
 # Installation Guid
 
-First install [Termux](https://f-droid.org/repo/com.termux_1022.apk) and [Termux:api](https://f-droid.org/repo/com.termux.api_1002.apk) from Fdroid or GitHub, dont use termux from playstore, that is a outdated version and it doesn't have the nessary pakages for the tool to run
+First install [Termux](https://f-droid.org/repo/com.termux_1022.apk) and [Termux:api](https://f-droid.org/repo/com.termux.api_1002.apk) from Fdroid or GitHub, dont use termux from playstore, that is a outdated version and it doesn't have the necessary packages for the tool to run
 
 # Give Termux storage permission
 ```bash
