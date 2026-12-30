@@ -42,9 +42,11 @@ This tool achieves its completely **No-Root framework** by:
 
 7. After you connect booth phone, if the target phone gets detected by the scrip, you will see a Termux api pop-up on the host phone asking to allow access to the connected usb device, Press "OK" on that pop-up as soon as it appears without any dealy, as you will have only ~2 to ~3 befor your target phone times out and reboots
 
-9. If your timing is perfect, the opration will begin, it finishing timing depends on your host phone and the command you give ot
+9. If your timing is perfect, the opration will begin, it finishing timing depends on your host phone and the command you give it
 
-10. After it finises, you can safely unplug the phone and reboot
+10. After it finishes, i will show "The Given Command Has Finished Successfully, You can Safely Disconnect the Target Phone"
+
+12. After it appers, you can safely unplug the phone and reboot
 
 # Installation Guid
 
